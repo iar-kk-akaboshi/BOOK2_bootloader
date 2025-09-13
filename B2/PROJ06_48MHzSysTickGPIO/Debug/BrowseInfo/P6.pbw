@@ -1,0 +1,170 @@
+[
+  {
+    "ID": "c:@RCC_CR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "RCC_CR",
+    "location": {
+      "column": "35",
+      "line": "1",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "RCC_CR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@RCC_IOPENR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "RCC_IOPENR",
+    "location": {
+      "column": "35",
+      "line": "2",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "RCC_IOPENR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@GPIOA_MODER",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "GPIOA_MODER",
+    "location": {
+      "column": "35",
+      "line": "3",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "GPIOA_MODER",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@GPIOA_OTYPER",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "GPIOA_OTYPER",
+    "location": {
+      "column": "35",
+      "line": "4",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "GPIOA_OTYPER",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@GPIOA_PUPDR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "GPIOA_PUPDR",
+    "location": {
+      "column": "35",
+      "line": "5",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "GPIOA_PUPDR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@GPIOA_ODR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "GPIOA_ODR",
+    "location": {
+      "column": "35",
+      "line": "6",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "GPIOA_ODR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@SYST_CSR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "SYST_CSR",
+    "location": {
+      "column": "33",
+      "line": "8",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "SYST_CSR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@SYST_RVR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "SYST_RVR",
+    "location": {
+      "column": "33",
+      "line": "9",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "SYST_RVR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@SYST_CVR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "SYST_CVR",
+    "location": {
+      "column": "33",
+      "line": "10",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "SYST_CVR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@systick_count",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "systick_count",
+    "location": {
+      "column": "5",
+      "line": "13",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "systick_count",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@SysTick_Handler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void SysTick_Handler(void)",
+    "location": {
+      "column": "6",
+      "line": "14",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "SysTick_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@main",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "int main(void)",
+    "location": {
+      "column": "5",
+      "line": "21",
+      "path": "C:\\home\\B2\\PROJ06_48MHzSysTickGPIO\\main.c"
+    },
+    "name": "main",
+    "origin": "project_file",
+    "scope": null
+  }
+]

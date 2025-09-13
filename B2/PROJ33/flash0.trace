@@ -1,0 +1,7 @@
+﻿ 76.346: File generated Mon Jul 21 10:19:46 2025
+
+  0.000: Pass 1 of 1
+  0.000: Starting fragment-style flashloader pass.
+  0.000: Device: C:\iar\ewarm-9.60.4\arm/config/flashloader/ST/FlashSTM32C03xx6.flash
+  0.009: Flash loader: C:\iar\ewarm-9.60.4\arm/config/flashloader/ST/FlashSTM32C0xxx_RAM12KB.out
+  1.408: Flash loading pass finished

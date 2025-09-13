@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildDb>
+    <Tool>
+        <Name>linker</Name>
+        <Parent>
+            <Path>C:\home\B2\PROJ21\Debug\Exe\P21.out</Path>
+            <Output>
+                <Path>C:\home\B2\PROJ21\Debug\List\P21.map</Path>
+            </Output>
+        </Parent>
+    </Tool>
+</BuildDb>

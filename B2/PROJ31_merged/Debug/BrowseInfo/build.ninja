@@ -1,0 +1,49 @@
+##IAR Ninja build file
+
+
+#Rules
+rule COMPILER_XCL
+  command = C$:\iar\ewarm-9.60.4\common\bin\XclFileGenerator.exe $xclcommand -f "$rspfile_name"
+  description = IAR_NEW_TOOL+++COMPILER_XCL+++$out
+  rspfile = $rspfile_name
+  rspfile_content = $flags
+
+rule INDEXER
+  command = C$:\iar\ewarm-9.60.4\common\bin\SourceIndexer.exe $flags
+  depfile = $out.dep
+  deps = gcc
+  description = IAR_NEW_TOOL+++INDEXER+++$out
+
+rule MAKEBROWSE
+  command = C$:\iar\ewarm-9.60.4\common\bin\makeBrowseData.exe $flags
+  description = IAR_NEW_TOOL+++MAKEBROWSE+++$out
+
+rule PDBLINK
+  command = C$:\iar\ewarm-9.60.4\common\bin\PbdLink.exe $flags
+  description = IAR_NEW_TOOL+++PDBLINK+++$out
+
+
+
+#Build steps
+build C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.xcl : COMPILER_XCL 
+    flags = C$:\home\B2\PROJ31_merged\boot_main.c -o C$:\home\B2\PROJ31_merged\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M0+ -e --fpu=None --dlib_config C$:\iar\ewarm-9.60.4\arm\inc\c\DLib_Config_Normal.h -Ol --predef_macros C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.tmp
+    rspfile_name = C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.xcl.rsp
+    xclcommand = -source_file C$:\home\B2\PROJ31_merged\boot_main.c -xcl_file C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.xcl -macro_file C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.tmp -icc_path C$:\iar\ewarm-9.60.4\arm\bin\iccarm.exe
+
+build C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.xcl : COMPILER_XCL 
+    flags = C$:\home\B2\PROJ31_merged\main.c -o C$:\home\B2\PROJ31_merged\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M0+ -e --fpu=None --dlib_config C$:\iar\ewarm-9.60.4\arm\inc\c\DLib_Config_Normal.h -Ol --predef_macros C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.tmp
+    rspfile_name = C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.xcl.rsp
+    xclcommand = -source_file C$:\home\B2\PROJ31_merged\main.c -xcl_file C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.xcl -macro_file C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.tmp -icc_path C$:\iar\ewarm-9.60.4\arm\bin\iccarm.exe
+
+build C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.pbi : INDEXER C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.xcl | C$:\home\B2\PROJ31_merged\boot_main.c
+    flags = -out=C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.pbi -f C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.xcl
+
+build C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.pbi : INDEXER C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.xcl | C$:\home\B2\PROJ31_merged\main.c
+    flags = -out=C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.pbi -f C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.xcl
+
+build C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\MERGED.pbw : MAKEBROWSE C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\MERGED.pbd
+    flags = C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\MERGED.pbd -output C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\MERGED.pbw
+
+build C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\MERGED.pbd : PDBLINK C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.pbi | C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.pbi
+    flags = -M C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\MERGED.pbd C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\boot_main.pbi C$:\home\B2\PROJ31_merged\Debug\BrowseInfo\main.pbi
+

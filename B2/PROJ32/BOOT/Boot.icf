@@ -1,0 +1,20 @@
+
+define memory mem with size = 4G;
+define region ROM1_region   = mem:[from 0x08000000   to 0x08003FFF]; //16KB
+define region ROM2_region  = mem:[from 0x08004000   to 0x08005FFF]; // 8KB
+define region ROM3_region  = mem:[from 0x08006000   to 0x08007FFF]; // 8KB
+define region RAM1_region   = mem:[from 0x20000000   to 0x20001FFF]; // 8KB
+define region RAM2_region   = mem:[from 0x20002000   to 0x20002FFF];// 4KB
+
+
+initialize by copy { readwrite };
+
+define block CSTACK     with alignment = 8, size = 0x400     { };
+
+place at address mem:0x08000000 { readonly section .intvec };
+
+place in ROM1_region   { readonly };
+place in ROM2_region   { section IMAGE1 };
+place in ROM3_region   { section IMAGE2 };
+place in RAM2_region   { readwrite,  block CSTACK  };
+

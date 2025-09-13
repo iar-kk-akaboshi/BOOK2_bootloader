@@ -1,0 +1,254 @@
+[
+  {
+    "ID": "c:@RCC_CR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "RCC_CR",
+    "location": {
+      "column": "35",
+      "line": "1",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "RCC_CR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@RCC_IOPENR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "RCC_IOPENR",
+    "location": {
+      "column": "35",
+      "line": "2",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "RCC_IOPENR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@RCC_APBENR2",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "RCC_APBENR2",
+    "location": {
+      "column": "34",
+      "line": "3",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "RCC_APBENR2",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@TIM1_CR1",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "TIM1_CR1",
+    "location": {
+      "column": "36",
+      "line": "5",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1_CR1",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@TIM1_CR2",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "TIM1_CR2",
+    "location": {
+      "column": "34",
+      "line": "6",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1_CR2",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@TIM1_DIER",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "TIM1_DIER",
+    "location": {
+      "column": "36",
+      "line": "7",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1_DIER",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@TIM1_SR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "TIM1_SR",
+    "location": {
+      "column": "34",
+      "line": "8",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1_SR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@TIM1_CNT",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "TIM1_CNT",
+    "location": {
+      "column": "34",
+      "line": "9",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1_CNT",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@TIM1_PSC",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "TIM1_PSC",
+    "location": {
+      "column": "34",
+      "line": "10",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1_PSC",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@TIM1_ARR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "TIM1_ARR",
+    "location": {
+      "column": "34",
+      "line": "11",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1_ARR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@GPIOA_MODER",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "GPIOA_MODER",
+    "location": {
+      "column": "35",
+      "line": "14",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "GPIOA_MODER",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@GPIOA_OTYPER",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "GPIOA_OTYPER",
+    "location": {
+      "column": "35",
+      "line": "15",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "GPIOA_OTYPER",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@GPIOA_PUPDR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "GPIOA_PUPDR",
+    "location": {
+      "column": "35",
+      "line": "16",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "GPIOA_PUPDR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@GPIOA_ODR",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "GPIOA_ODR",
+    "location": {
+      "column": "35",
+      "line": "17",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "GPIOA_ODR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@NVIC_ISER0",
+    "What": "Variable",
+    "defdec": "Dec",
+    "display": "NVIC_ISER0",
+    "location": {
+      "column": "33",
+      "line": "20",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "NVIC_ISER0",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@TIM1count",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "TIM1count",
+    "location": {
+      "column": "5",
+      "line": "22",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1count",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@TIM1_BRK_UP_TRG_COM_IRQHandler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void TIM1_BRK_UP_TRG_COM_IRQHandler(void)",
+    "location": {
+      "column": "6",
+      "line": "24",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "TIM1_BRK_UP_TRG_COM_IRQHandler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@main",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "int main(void)",
+    "location": {
+      "column": "5",
+      "line": "35",
+      "path": "C:\\home\\B2\\PROJ07_48MHzTIM1\\main.c"
+    },
+    "name": "main",
+    "origin": "project_file",
+    "scope": null
+  }
+]

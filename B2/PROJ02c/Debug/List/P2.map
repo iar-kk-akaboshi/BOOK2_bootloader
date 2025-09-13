@@ -1,0 +1,205 @@
+###############################################################################
+#
+# IAR ELF Linker V9.60.4.438/W64 for ARM                  13/Sep/2025  08:16:16
+# Copyright 2007-2025 IAR Systems AB.
+#
+#    Output file  =  C:\home\B2\PROJ02c\Debug\Exe\P2.out
+#    Map file     =  C:\home\B2\PROJ02c\Debug\List\P2.map
+#    Command line =
+#        -f C:\home\B2\PROJ02c\Debug\Exe\P2.out.rsp
+#        (C:\home\B2\PROJ02c\Debug\Obj\main.o --no_out_extension -o
+#        C:\home\B2\PROJ02c\Debug\Exe\P2.out --redirect _Printf=_PrintfFullNoMb
+#        --redirect _Scanf=_ScanfFullNoMb --map
+#        C:\home\B2\PROJ02c\Debug\List\P2.map --config
+#        C:\iar\ewarm-9.60.4\arm/config/linker/ST/stm32c03xx6.icf --semihosting
+#        --entry __iar_program_start --vfe --text_out locale --cpu=Cortex-M0+
+#        --fpu=None) --dependencies=n
+#        C:\home\B2\PROJ02c\Debug\Exe\P2.out.iar_deps
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0000 { ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x800'7fff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block PROC_STACK with size = 0, alignment = 8 { };
+define block HEAP with size = 2K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'2fff] {
+          rw, block CSTACK, block PROC_STACK, block HEAP };
+
+No sections matched the following patterns:
+
+  rw  in "P2"
+
+
+  Section   Kind         Address  Alignment   Size  Object
+  -------   ----         -------  ---------   ----  ------
+"A0":                                         0x40
+  .intvec   ro code   0x800'0000          4   0x40  vector_table_M.o [3]
+                    - 0x800'0040              0x40
+
+"P1":                                        0x11c
+  .text     ro code   0x800'0040          4   0xb4  main.o [1]
+  .text     ro code   0x800'00f4          4   0x1e  cmain.o [3]
+  .text     ro code   0x800'0112          2    0x4  low_level_init.o [2]
+  .text     ro code   0x800'0116          2    0x8  exit.o [2]
+  .text     ro code   0x800'011e          2    0x2  vectortrap_M.o [3]
+  .text     ro code   0x800'0120          4    0xa  cexit.o [3]
+  .text     ro code   0x800'012c          4   0x14  exit.o [4]
+  .text     ro code   0x800'0140          4   0x1c  cstartup_M.o [3]
+                    - 0x800'015c             0x11c
+
+"P2":                                        0x400
+  CSTACK             0x2000'0000          8  0x400  <Block>
+    CSTACK  uninit   0x2000'0000             0x400  <Block tail>
+                   - 0x2000'0400             0x400
+
+Absolute sections, part 1 of 6:                0x4
+  .noinit   uninit   0x4002'1034               0x4  main.o [1]
+                   - 0x4002'1038               0x4
+
+Absolute sections, part 2 of 6:                0x8
+  .noinit   uninit   0x5000'0000               0x4  main.o [1]
+  .noinit   uninit   0x5000'0004               0x4  main.o [1]
+                   - 0x5000'0008               0x8
+
+Absolute sections, part 3 of 6:                0x4
+  .noinit   uninit   0x5000'000c               0x4  main.o [1]
+                   - 0x5000'0010               0x4
+
+Absolute sections, part 4 of 6:                0x4
+  .noinit   uninit   0x5000'0014               0x4  main.o [1]
+                   - 0x5000'0018               0x4
+
+Absolute sections, part 5 of 6:                0x4
+  .noinit   uninit   0x5000'0800               0x4  main.o [1]
+                   - 0x5000'0804               0x4
+
+Absolute sections, part 6 of 6:                0x8
+  .noinit   uninit   0x5000'080c               0x4  main.o [1]
+  .noinit   uninit   0x5000'0810               0x4  main.o [1]
+                   - 0x5000'0814               0x8
+
+Unused ranges:
+
+         From           To    Size
+         ----           --    ----
+   0x800'015c   0x800'7fff  0x7ea4
+  0x2000'0400  0x2000'2fff  0x2c00
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  rw data  rw data
+                                         (abs)
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+C:\home\B2\PROJ02c\Debug\Obj: [1]
+    main.o                180                32
+    -------------------------------------------
+    Total:                180                32
+
+dl6M_tln.a: [2]
+    exit.o                  8
+    low_level_init.o        4
+    -------------------------------------------
+    Total:                 12
+
+rt6M_tl.a: [3]
+    cexit.o                10
+    cmain.o                30
+    cstartup_M.o           28
+    vector_table_M.o       64
+    vectortrap_M.o          2
+    -------------------------------------------
+    Total:                134
+
+shb_l.a: [4]
+    exit.o                 20
+    -------------------------------------------
+    Total:                 20
+
+    Gaps                    2
+    Linker created               1'024
+-----------------------------------------------
+    Grand Total:          348    1'024       32
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                     Address  Size  Type      Object
+-----                     -------  ----  ----      ------
+?main                  0x800'00f5        Code  Gb  cmain.o [3]
+BusFault_Handler       0x800'011f        Code  Wk  vectortrap_M.o [3]
+CSTACK$$Base          0x2000'0000         --   Gb  - Linker created -
+CSTACK$$Limit         0x2000'0400         --   Gb  - Linker created -
+DebugMon_Handler       0x800'011f        Code  Wk  vectortrap_M.o [3]
+GPIOA_MODER           0x5000'0000   0x4  Data  Wk  main.o [1]
+GPIOA_ODR             0x5000'0014   0x4  Data  Wk  main.o [1]
+GPIOA_OTYPER          0x5000'0004   0x4  Data  Wk  main.o [1]
+GPIOA_PUPDR           0x5000'000c   0x4  Data  Wk  main.o [1]
+GPIOC_IDR             0x5000'0810   0x4  Data  Wk  main.o [1]
+GPIOC_MODER           0x5000'0800   0x4  Data  Wk  main.o [1]
+GPIOC_PUPDR           0x5000'080c   0x4  Data  Wk  main.o [1]
+HardFault_Handler      0x800'011f        Code  Wk  vectortrap_M.o [3]
+MemManage_Handler      0x800'011f        Code  Wk  vectortrap_M.o [3]
+NMI_Handler            0x800'011f        Code  Wk  vectortrap_M.o [3]
+PendSV_Handler         0x800'011f        Code  Wk  vectortrap_M.o [3]
+RCC_IOPENR            0x4002'1034   0x4  Data  Wk  main.o [1]
+Region$$Table$$Base           0x0         --   Gb  - Linker created -
+Region$$Table$$Limit          0x0         --   Gb  - Linker created -
+SVC_Handler            0x800'011f        Code  Wk  vectortrap_M.o [3]
+SysTick_Handler        0x800'011f        Code  Wk  vectortrap_M.o [3]
+UsageFault_Handler     0x800'011f        Code  Wk  vectortrap_M.o [3]
+__cmain                0x800'00f5        Code  Gb  cmain.o [3]
+__exit                 0x800'012d  0x14  Code  Gb  exit.o [4]
+__iar_program_start    0x800'0141        Code  Gb  cstartup_M.o [3]
+__low_level_init       0x800'0113   0x4  Code  Gb  low_level_init.o [2]
+__vector_table         0x800'0000        Data  Gb  vector_table_M.o [3]
+_call_main             0x800'0101        Code  Gb  cmain.o [3]
+_exit                  0x800'0121        Code  Gb  cexit.o [3]
+delay                  0x800'0041  0x18  Code  Gb  main.o [1]
+exit                   0x800'0117   0x8  Code  Gb  exit.o [2]
+main                   0x800'0059  0x74  Code  Gb  main.o [1]
+
+
+[1] = C:\home\B2\PROJ02c\Debug\Obj
+[2] = dl6M_tln.a
+[3] = rt6M_tl.a
+[4] = shb_l.a
+
+    348 bytes of readonly  code memory
+  1'024 bytes of readwrite data memory (+ 32 absolute)
+
+Errors: none
+Warnings: none

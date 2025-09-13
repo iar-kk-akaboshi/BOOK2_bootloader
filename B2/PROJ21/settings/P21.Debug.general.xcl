@@ -1,0 +1,15 @@
+C:\iar\ewarm-9.60.4\arm\bin\armPROC.dll
+
+ C:\iar\ewarm-9.60.4\arm\bin\armSTLINK.dll
+
+ C:\home\B2\PROJ21\Debug\Exe\P21.out
+
+ --plugin=C:\iar\ewarm-9.60.4\arm\bin\armLibSupportUniversal.dll
+
+ --device_macro=C:\iar\ewarm-9.60.4\arm/config/debugger/ST/STM32C0xx.dmac
+
+ --macro=C:\home\B2\PROJ21\ram_apl.mac
+
+ 
+
+

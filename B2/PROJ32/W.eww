@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspace>
+    <project>
+        <path>$WS_DIR$\BOOT\BOOT2.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\RAM1\RAM1.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\RAM2\RAM2.ewp</path>
+    </project>
+    <batchBuild />
+</workspace>

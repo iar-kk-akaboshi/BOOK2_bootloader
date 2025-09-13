@@ -1,0 +1,832 @@
+; data-    0 
+send  $0 
+; data-    1 
+send  $24 
+; data-    2 
+send  $0 
+; data-    3 
+send  $20 
+; data-    4 
+send  $61 
+; data-    5 
+send  $1 
+; data-    6 
+send  $0 
+; data-    7 
+send  $20 
+ mpause 1 
+; data-    8 
+send  $7f 
+; data-    9 
+send  $1 
+; data-   10 
+send  $0 
+; data-   11 
+send  $20 
+; data-   12 
+send  $7f 
+; data-   13 
+send  $1 
+; data-   14 
+send  $0 
+; data-   15 
+send  $20 
+ mpause 1 
+; data-   16 
+send  $7f 
+; data-   17 
+send  $1 
+; data-   18 
+send  $0 
+; data-   19 
+send  $20 
+; data-   20 
+send  $7f 
+; data-   21 
+send  $1 
+; data-   22 
+send  $0 
+; data-   23 
+send  $20 
+ mpause 1 
+; data-   24 
+send  $7f 
+; data-   25 
+send  $1 
+; data-   26 
+send  $0 
+; data-   27 
+send  $20 
+; data-   28 
+send  $0 
+; data-   29 
+send  $0 
+; data-   30 
+send  $0 
+; data-   31 
+send  $0 
+ mpause 1 
+; data-   32 
+send  $0 
+; data-   33 
+send  $0 
+; data-   34 
+send  $0 
+; data-   35 
+send  $0 
+; data-   36 
+send  $0 
+; data-   37 
+send  $0 
+; data-   38 
+send  $0 
+; data-   39 
+send  $0 
+ mpause 1 
+; data-   40 
+send  $0 
+; data-   41 
+send  $0 
+; data-   42 
+send  $0 
+; data-   43 
+send  $0 
+; data-   44 
+send  $7f 
+; data-   45 
+send  $1 
+; data-   46 
+send  $0 
+; data-   47 
+send  $20 
+ mpause 1 
+; data-   48 
+send  $7f 
+; data-   49 
+send  $1 
+; data-   50 
+send  $0 
+; data-   51 
+send  $20 
+; data-   52 
+send  $0 
+; data-   53 
+send  $0 
+; data-   54 
+send  $0 
+; data-   55 
+send  $0 
+ mpause 1 
+; data-   56 
+send  $7f 
+; data-   57 
+send  $1 
+; data-   58 
+send  $0 
+; data-   59 
+send  $20 
+; data-   60 
+send  $41 
+; data-   61 
+send  $0 
+; data-   62 
+send  $0 
+; data-   63 
+send  $20 
+ mpause 1 
+; data-   64 
+send  $0 
+; data-   65 
+send  $b5 
+; data-   66 
+send  $1a 
+; data-   67 
+send  $48 
+; data-   68 
+send  $1 
+; data-   69 
+send  $78 
+; data-   70 
+send  $c9 
+; data-   71 
+send  $7 
+ mpause 1 
+; data-   72 
+send  $5 
+; data-   73 
+send  $d5 
+; data-   74 
+send  $19 
+; data-   75 
+send  $49 
+; data-   76 
+send  $a 
+; data-   77 
+send  $68 
+; data-   78 
+send  $20 
+; data-   79 
+send  $23 
+ mpause 1 
+; data-   80 
+send  $9a 
+; data-   81 
+send  $43 
+; data-   82 
+send  $a 
+; data-   83 
+send  $60 
+; data-   84 
+send  $4 
+; data-   85 
+send  $e0 
+; data-   86 
+send  $16 
+; data-   87 
+send  $49 
+ mpause 1 
+; data-   88 
+send  $a 
+; data-   89 
+send  $68 
+; data-   90 
+send  $20 
+; data-   91 
+send  $23 
+; data-   92 
+send  $13 
+; data-   93 
+send  $43 
+; data-   94 
+send  $b 
+; data-   95 
+send  $60 
+ mpause 1 
+; data-   96 
+send  $1 
+; data-   97 
+send  $68 
+; data-   98 
+send  $49 
+; data-   99 
+send  $1c 
+; data-  100 
+send  $1 
+; data-  101 
+send  $60 
+; data-  102 
+send  $0 
+; data-  103 
+send  $bd 
+ mpause 1 
+; data-  104 
+send  $0 
+; data-  105 
+send  $b5 
+; data-  106 
+send  $12 
+; data-  107 
+send  $48 
+; data-  108 
+send  $12 
+; data-  109 
+send  $49 
+; data-  110 
+send  $8 
+; data-  111 
+send  $60 
+ mpause 1 
+; data-  112 
+send  $12 
+; data-  113 
+send  $48 
+; data-  114 
+send  $1 
+; data-  115 
+send  $68 
+; data-  116 
+send  $1 
+; data-  117 
+send  $22 
+; data-  118 
+send  $a 
+; data-  119 
+send  $43 
+ mpause 1 
+; data-  120 
+send  $2 
+; data-  121 
+send  $60 
+; data-  122 
+send  $11 
+; data-  123 
+send  $48 
+; data-  124 
+send  $a0 
+; data-  125 
+send  $21 
+; data-  126 
+send  $c9 
+; data-  127 
+send  $5 
+ mpause 1 
+; data-  128 
+send  $a 
+; data-  129 
+send  $68 
+; data-  130 
+send  $2 
+; data-  131 
+send  $40 
+; data-  132 
+send  $80 
+; data-  133 
+send  $23 
+; data-  134 
+send  $db 
+; data-  135 
+send  $0 
+ mpause 1 
+; data-  136 
+send  $13 
+; data-  137 
+send  $43 
+; data-  138 
+send  $b 
+; data-  139 
+send  $60 
+; data-  140 
+send  $d 
+; data-  141 
+send  $49 
+; data-  142 
+send  $a 
+; data-  143 
+send  $68 
+ mpause 1 
+; data-  144 
+send  $20 
+; data-  145 
+send  $23 
+; data-  146 
+send  $9a 
+; data-  147 
+send  $43 
+; data-  148 
+send  $a 
+; data-  149 
+send  $60 
+; data-  150 
+send  $c 
+; data-  151 
+send  $49 
+ mpause 1 
+; data-  152 
+send  $a 
+; data-  153 
+send  $68 
+; data-  154 
+send  $10 
+; data-  155 
+send  $40 
+; data-  156 
+send  $8 
+; data-  157 
+send  $60 
+; data-  158 
+send  $b 
+; data-  159 
+send  $48 
+ mpause 1 
+; data-  160 
+send  $b 
+; data-  161 
+send  $49 
+; data-  162 
+send  $8 
+; data-  163 
+send  $60 
+; data-  164 
+send  $7 
+; data-  165 
+send  $20 
+; data-  166 
+send  $b 
+; data-  167 
+send  $49 
+ mpause 1 
+; data-  168 
+send  $8 
+; data-  169 
+send  $60 
+; data-  170 
+send  $fe 
+; data-  171 
+send  $e7 
+; data-  172 
+send  $84 
+; data-  173 
+send  $1 
+; data-  174 
+send  $0 
+; data-  175 
+send  $20 
+ mpause 1 
+; data-  176 
+send  $14 
+; data-  177 
+send  $0 
+; data-  178 
+send  $0 
+; data-  179 
+send  $50 
+; data-  180 
+send  $0 
+; data-  181 
+send  $0 
+; data-  182 
+send  $0 
+; data-  183 
+send  $20 
+ mpause 1 
+; data-  184 
+send  $8 
+; data-  185 
+send  $ed 
+; data-  186 
+send  $0 
+; data-  187 
+send  $e0 
+; data-  188 
+send  $34 
+; data-  189 
+send  $10 
+; data-  190 
+send  $2 
+; data-  191 
+send  $40 
+ mpause 1 
+; data-  192 
+send  $ff 
+; data-  193 
+send  $f3 
+; data-  194 
+send  $ff 
+; data-  195 
+send  $ff 
+; data-  196 
+send  $4 
+; data-  197 
+send  $0 
+; data-  198 
+send  $0 
+; data-  199 
+send  $50 
+ mpause 1 
+; data-  200 
+send  $c 
+; data-  201 
+send  $0 
+; data-  202 
+send  $0 
+; data-  203 
+send  $50 
+; data-  204 
+send  $ff 
+; data-  205 
+send  $ff 
+; data-  206 
+send  $ff 
+; data-  207 
+send  $0 
+ mpause 1 
+; data-  208 
+send  $14 
+; data-  209 
+send  $e0 
+; data-  210 
+send  $0 
+; data-  211 
+send  $e0 
+; data-  212 
+send  $10 
+; data-  213 
+send  $e0 
+; data-  214 
+send  $0 
+; data-  215 
+send  $e0 
+ mpause 1 
+; data-  216 
+send  $70 
+; data-  217 
+send  $b4 
+; data-  218 
+send  $1 
+; data-  219 
+send  $21 
+; data-  220 
+send  $0 
+; data-  221 
+send  $22 
+; data-  222 
+send  $13 
+; data-  223 
+send  $e0 
+ mpause 1 
+; data-  224 
+send  $3 
+; data-  225 
+send  $68 
+; data-  226 
+send  $0 
+; data-  227 
+send  $1d 
+; data-  228 
+send  $b 
+; data-  229 
+send  $42 
+; data-  230 
+send  $2 
+; data-  231 
+send  $d0 
+ mpause 1 
+; data-  232 
+send  $4d 
+; data-  233 
+send  $46 
+; data-  234 
+send  $eb 
+; data-  235 
+send  $18 
+; data-  236 
+send  $5b 
+; data-  237 
+send  $1e 
+; data-  238 
+send  $1a 
+; data-  239 
+send  $60 
+ mpause 1 
+; data-  240 
+send  $1b 
+; data-  241 
+send  $1d 
+; data-  242 
+send  $24 
+; data-  243 
+send  $1f 
+; data-  244 
+send  $4 
+; data-  245 
+send  $2c 
+; data-  246 
+send  $fa 
+; data-  247 
+send  $d2 
+ mpause 1 
+; data-  248 
+send  $1d 
+; data-  249 
+send  $0 
+; data-  250 
+send  $a6 
+; data-  251 
+send  $7 
+; data-  252 
+send  $1 
+; data-  253 
+send  $d5 
+; data-  254 
+send  $1a 
+; data-  255 
+send  $80 
+ mpause 1 
+; data-  256 
+send  $ad 
+; data-  257 
+send  $1c 
+; data-  258 
+send  $c 
+; data-  259 
+send  $40 
+; data-  260 
+send  $0 
+; data-  261 
+send  $d0 
+; data-  262 
+send  $2a 
+; data-  263 
+send  $70 
+ mpause 1 
+; data-  264 
+send  $4 
+; data-  265 
+send  $68 
+; data-  266 
+send  $0 
+; data-  267 
+send  $1d 
+; data-  268 
+send  $0 
+; data-  269 
+send  $2c 
+; data-  270 
+send  $e7 
+; data-  271 
+send  $d1 
+ mpause 1 
+; data-  272 
+send  $70 
+; data-  273 
+send  $bc 
+; data-  274 
+send  $70 
+; data-  275 
+send  $47 
+; data-  276 
+send  $10 
+; data-  277 
+send  $b5 
+; data-  278 
+send  $7 
+; data-  279 
+send  $49 
+ mpause 1 
+; data-  280 
+send  $79 
+; data-  281 
+send  $44 
+; data-  282 
+send  $18 
+; data-  283 
+send  $31 
+; data-  284 
+send  $6 
+; data-  285 
+send  $4c 
+; data-  286 
+send  $7c 
+; data-  287 
+send  $44 
+ mpause 1 
+; data-  288 
+send  $16 
+; data-  289 
+send  $34 
+; data-  290 
+send  $4 
+; data-  291 
+send  $e0 
+; data-  292 
+send  $8 
+; data-  293 
+send  $1d 
+; data-  294 
+send  $a 
+; data-  295 
+send  $68 
+ mpause 1 
+; data-  296 
+send  $89 
+; data-  297 
+send  $18 
+; data-  298 
+send  $88 
+; data-  299 
+send  $47 
+; data-  300 
+send  $1 
+; data-  301 
+send  $0 
+; data-  302 
+send  $a1 
+; data-  303 
+send  $42 
+ mpause 1 
+; data-  304 
+send  $f8 
+; data-  305 
+send  $d1 
+; data-  306 
+send  $10 
+; data-  307 
+send  $bd 
+; data-  308 
+send  $8 
+; data-  309 
+send  $0 
+; data-  310 
+send  $0 
+; data-  311 
+send  $0 
+ mpause 1 
+; data-  312 
+send  $14 
+; data-  313 
+send  $0 
+; data-  314 
+send  $0 
+; data-  315 
+send  $0 
+; data-  316 
+send  $9d 
+; data-  317 
+send  $ff 
+; data-  318 
+send  $ff 
+; data-  319 
+send  $ff 
+ mpause 1 
+; data-  320 
+send  $4 
+; data-  321 
+send  $0 
+; data-  322 
+send  $0 
+; data-  323 
+send  $0 
+; data-  324 
+send  $84 
+; data-  325 
+send  $1 
+; data-  326 
+send  $0 
+; data-  327 
+send  $20 
+ mpause 1 
+; data-  328 
+send  $0 
+; data-  329 
+send  $0 
+; data-  330 
+send  $0 
+; data-  331 
+send  $0 
+; data-  332 
+send  $80 
+; data-  333 
+send  $b5 
+; data-  334 
+send  $0 
+; data-  335 
+send  $bf 
+ mpause 1 
+; data-  336 
+send  $0 
+; data-  337 
+send  $bf 
+; data-  338 
+send  $2 
+; data-  339 
+send  $4a 
+; data-  340 
+send  $11 
+; data-  341 
+send  $0 
+; data-  342 
+send  $18 
+; data-  343 
+send  $20 
+ mpause 1 
+; data-  344 
+send  $ab 
+; data-  345 
+send  $be 
+; data-  346 
+send  $fb 
+; data-  347 
+send  $e7 
+; data-  348 
+send  $26 
+; data-  349 
+send  $0 
+; data-  350 
+send  $2 
+; data-  351 
+send  $0 
+ mpause 1 
+; data-  352 
+send  $ff 
+; data-  353 
+send  $f7 
+; data-  354 
+send  $d8 
+; data-  355 
+send  $ff 
+; data-  356 
+send  $ff 
+; data-  357 
+send  $f7 
+; data-  358 
+send  $80 
+; data-  359 
+send  $ff 
+ mpause 1 
+; data-  360 
+send  $0 
+; data-  361 
+send  $f0 
+; data-  362 
+send  $0 
+; data-  363 
+send  $f8 
+; data-  364 
+send  $80 
+; data-  365 
+send  $b5 
+; data-  366 
+send  $0 
+; data-  367 
+send  $f0 
+ mpause 1 
+; data-  368 
+send  $1 
+; data-  369 
+send  $f8 
+; data-  370 
+send  $1 
+; data-  371 
+send  $bd 
+; data-  372 
+send  $7 
+; data-  373 
+send  $46 
+; data-  374 
+send  $38 
+; data-  375 
+send  $46 
+ mpause 1 
+; data-  376 
+send  $ff 
+; data-  377 
+send  $f7 
+; data-  378 
+send  $e8 
+; data-  379 
+send  $ff 
+; data-  380 
+send  $fb 
+; data-  381 
+send  $e7 
+; data-  382 
+send  $fe 
+; data-  383 
+send  $e7 
+ mpause 1 
+; data-  384 
+send  $a4 
+; data-  385 
+send  $3e 
+; data-  386 
+send  $8a 
+; data-  387 
+send  $0 
+send  $FF 
+send  $FF 
+send  $FF 
+send  $FF 
+send  $FF 
+send  $FF 
+send  $FF 
+send  $FF 

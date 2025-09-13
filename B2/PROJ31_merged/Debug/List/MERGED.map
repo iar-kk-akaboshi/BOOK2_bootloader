@@ -1,0 +1,288 @@
+###############################################################################
+#
+# IAR ELF Linker V9.60.4.438/W64 for ARM                  13/Sep/2025  09:15:59
+# Copyright 2007-2025 IAR Systems AB.
+#
+#    Output file  =  C:\home\B2\PROJ31_merged\Debug\Exe\MERGED.out
+#    Map file     =  C:\home\B2\PROJ31_merged\Debug\List\MERGED.map
+#    Command line =
+#        -f C:\home\B2\PROJ31_merged\Debug\Exe\MERGED.out.rsp
+#        (C:\home\B2\PROJ31_merged\Debug\Obj\boot_main.o
+#        C:\home\B2\PROJ31_merged\Debug\Obj\main.o
+#        C:\home\B2\PROJ31_merged\Debug\Obj\mystartup_M.o
+#        C:\home\B2\PROJ31_merged\Debug\Obj\myvector_table_M.o
+#        --no_out_extension -o C:\home\B2\PROJ31_merged\Debug\Exe\MERGED.out
+#        --map C:\home\B2\PROJ31_merged\Debug\List\MERGED.map --config
+#        C:\home\B2\PROJ31_merged\merged.icf --semihosting --entry
+#        __iar_program_start --vfe --text_out locale --cpu=Cortex-M0+
+#        --fpu=None) --dependencies=n
+#        C:\home\B2\PROJ31_merged\Debug\Exe\MERGED.out.iar_deps
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0000 { ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x800'3fff] {
+          section .text, section .rodata, section RAM_data_init,
+          section RAM_intvec_init, section RAM_text_init,
+          section .iar.init_table, section .iar.init_table_RAM_INIT };
+"P2":  place in [from 0x2000'2000 to 0x2000'2fff] {
+          section .data, section .bss };
+define block CSTACK with size = 1K, alignment = 8 { };
+"P4":  place in [from 0x2000'2000 to 0x2000'2fff] { block CSTACK };
+"A1":  place at address 0x2000'0000 { section RAM_intvec };
+"P3":  place in [from 0x2000'0000 to 0x2000'1fff] {
+          section RAM_text, section RAM_data };
+initialize by copy { section RAM_data, section RAM_text, section RAM_intvec };
+use init table RAM_INIT for {
+   section RAM_data, section RAM_text, section RAM_intvec };
+
+No sections matched the following patterns:
+
+  section .bss             in "P2|P4"
+  section .data            in "P2|P4"
+  section .iar.init_table  in "P1"
+
+
+  Section                 Kind         Address  Alignment   Size  Object
+  -------                 ----         -------  ---------   ----  ------
+"A0":                                                       0x40
+  .intvec                 ro code   0x800'0000          4   0x40  vector_table_M.o [3]
+                                  - 0x800'0040              0x40
+
+"P1":                                                      0x264
+  .text                   ro code   0x800'0040          2   0x80  lz77_init_single.o [3]
+  .text                   ro code   0x800'00c0          4   0x54  boot_main.o [1]
+  .text                   ro code   0x800'0114          4   0x40  data_init.o [3]
+  .iar.init_table_RAM_INIT
+                          const     0x800'0154          4   0x20  - Linker created -
+  .text                   ro code   0x800'0174          4   0x1e  cmain.o [3]
+  .text                   ro code   0x800'0192          2    0x4  low_level_init.o [2]
+  .text                   ro code   0x800'0196          2    0x8  exit.o [2]
+  .text                   ro code   0x800'019e          2    0x2  myvector_table_M.o [1]
+  .text                   ro code   0x800'01a0          4    0xa  cexit.o [3]
+  .text                   ro code   0x800'01aa          2    0x2  vectortrap_M.o [3]
+  .text                   ro code   0x800'01ac          4   0x14  exit.o [4]
+  .text                   ro code   0x800'01c0          4   0x1c  cstartup_M.o [3]
+  Veneer                  ro code   0x800'01dc          4   0x10  - Linker created -
+  .text                   ro code   0x800'01ec          2    0x8  mystartup_M.o [1]
+  .rodata                 const     0x800'01f4               0x0  lz77_init_single.o [3]
+  Initializer bytes       const     0x800'01f4              0x91  <for P3-1>
+  Initializer bytes       const     0x800'0285              0x1f  <for section RAM_intvec-1>
+                                  - 0x800'02a4             0x264
+
+"A1":                                                       0x7c
+  section RAM_intvec-1             0x2000'0000              0x7c  <Init block>
+    RAM_intvec            inited   0x2000'0000          4   0x7c  myvector_table_M.o [1]
+                                 - 0x2000'007c              0x7c
+
+"P3":                                                       0xa0
+  P3-1                             0x2000'007c              0xa0  <Init block>
+    RAM_text              inited   0x2000'007c          4   0x98  main.o [1]
+    RAM_data              inited   0x2000'0114          4    0x4  main.o [1]
+    RAM_data              inited   0x2000'0118          4    0x4  main.o [1]
+                                 - 0x2000'011c              0xa0
+
+"P2|P4":                                                   0x400
+  CSTACK                           0x2000'2000          8  0x400  <Block>
+    CSTACK                uninit   0x2000'2000             0x400  <Block tail>
+                                 - 0x2000'2400             0x400
+
+Absolute sections, part 1 of 7:                              0x4
+  .noinit                 uninit   0x4002'1000               0x4  boot_main.o [1]
+                                 - 0x4002'1004               0x4
+
+Absolute sections, part 2 of 7:                              0x4
+  .noinit                 uninit   0x4002'1034               0x4  main.o [1]
+                                 - 0x4002'1038               0x4
+
+Absolute sections, part 3 of 7:                              0x8
+  .noinit                 uninit   0x5000'0000               0x4  main.o [1]
+  .noinit                 uninit   0x5000'0004               0x4  main.o [1]
+                                 - 0x5000'0008               0x8
+
+Absolute sections, part 4 of 7:                              0x4
+  .noinit                 uninit   0x5000'000c               0x4  main.o [1]
+                                 - 0x5000'0010               0x4
+
+Absolute sections, part 5 of 7:                              0x4
+  .noinit                 uninit   0x5000'0014               0x4  main.o [1]
+                                 - 0x5000'0018               0x4
+
+Absolute sections, part 6 of 7:                              0x8
+  .noinit                 uninit   0xe000'e010               0x4  main.o [1]
+  .noinit                 uninit   0xe000'e014               0x4  main.o [1]
+                                 - 0xe000'e018               0x8
+
+Absolute sections, part 7 of 7:                              0x4
+  .noinit                 uninit   0xe000'ed08               0x4  boot_main.o [1]
+                                 - 0xe000'ed0c               0x4
+
+Unused ranges:
+
+         From           To    Size
+         ----           --    ----
+   0x800'02a4   0x800'3fff  0x3d5c
+  0x2000'011c  0x2000'1fff  0x1ee4
+  0x2000'2400  0x2000'2fff   0xc00
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x1f (25% of destination):
+           0x800'0285  0x1f
+    1 destination range, total size 0x7c:
+          0x2000'0000  0x7c
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x91 (90% of destination):
+           0x800'01f4  0x91
+    1 destination range, total size 0xa0:
+          0x2000'007c  0xa0
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module              ro code  rw code  ro data  rw data  rw data
+                                                             (abs)
+    ------              -------  -------  -------  -------  -------
+command line/config:
+    ---------------------------------------------------------------
+    Total:
+
+C:\home\B2\PROJ31_merged\Debug\Obj: [1]
+    boot_main.o              84                                   8
+    main.o                           152      145        8       28
+    mystartup_M.o             8
+    myvector_table_M.o        2      124       31
+    ---------------------------------------------------------------
+    Total:                   94      276      176        8       36
+
+dl6M_tln.a: [2]
+    exit.o                    8
+    low_level_init.o          4
+    ---------------------------------------------------------------
+    Total:                   12
+
+rt6M_tl.a: [3]
+    cexit.o                  10
+    cmain.o                  30
+    cstartup_M.o             28
+    data_init.o              64
+    lz77_init_single.o      128
+    vector_table_M.o         64
+    vectortrap_M.o            2
+    ---------------------------------------------------------------
+    Total:                  326
+
+shb_l.a: [4]
+    exit.o                   20
+    ---------------------------------------------------------------
+    Total:                   20
+
+    Linker created           16                32    1'024
+-------------------------------------------------------------------
+    Grand Total:            468      276      208    1'032       36
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address  Size  Type      Object
+-----                       -------  ----  ----      ------
+.iar.init_table_RAM_INIT$$Base
+                         0x800'0154         --   Gb  - Linker created -
+.iar.init_table_RAM_INIT$$Limit
+                         0x800'0174         --   Gb  - Linker created -
+?main                    0x800'0175        Code  Gb  cmain.o [3]
+BusFault_Handler         0x800'01ab        Code  Wk  vectortrap_M.o [3]
+CSTACK$$Base            0x2000'2000         --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'2400         --   Gb  - Linker created -
+CompilerVersion         0x2000'0114   0x4  Data  Gb  main.o [1]
+DebugMon_Handler         0x800'01ab        Code  Wk  vectortrap_M.o [3]
+GPIOA_MODER             0x5000'0000   0x4  Data  Wk  main.o [1]
+GPIOA_ODR               0x5000'0014   0x4  Data  Wk  main.o [1]
+GPIOA_OTYPER            0x5000'0004   0x4  Data  Wk  main.o [1]
+GPIOA_PUPDR             0x5000'000c   0x4  Data  Wk  main.o [1]
+HardFault_Handler        0x800'019f        Code  Wk  myvector_table_M.o [1]
+MemManage_Handler        0x800'01ab        Code  Wk  vectortrap_M.o [3]
+NMI_Handler              0x800'019f        Code  Wk  myvector_table_M.o [1]
+PendSV_Handler           0x800'019f        Code  Wk  myvector_table_M.o [1]
+RCC_CR                  0x4002'1000   0x4  Data  Wk  boot_main.o [1]
+RCC_IOPENR              0x4002'1034   0x4  Data  Wk  main.o [1]
+Region$$RAM_INIT$$Base   0x800'0154         --   Gb  - Linker created -
+Region$$RAM_INIT$$Limit
+                         0x800'0174         --   Gb  - Linker created -
+Region$$Table$$Base             0x0         --   Gb  - Linker created -
+Region$$Table$$Limit            0x0         --   Gb  - Linker created -
+SVC_Handler              0x800'019f        Code  Wk  myvector_table_M.o [1]
+SYST_CSR                0xe000'e010   0x4  Data  Wk  main.o [1]
+SYST_RVR                0xe000'e014   0x4  Data  Wk  main.o [1]
+SysTick_Handler         0x2000'007d  0x28  Code  Gb  main.o [1]
+TIM1_BRK_UP_TRG_COM_IRQHandler
+                         0x800'019f        Code  Wk  myvector_table_M.o [1]
+UsageFault_Handler       0x800'01ab        Code  Wk  vectortrap_M.o [3]
+VTOR                    0xe000'ed08   0x4  Data  Wk  boot_main.o [1]
+__APP_iar_program_start
+                         0x800'01ed        Code  Gb  mystartup_M.o [1]
+__MYvector_table        0x2000'0000        Data  Gb  myvector_table_M.o [1]
+__cmain                  0x800'0175        Code  Gb  cmain.o [3]
+__exit                   0x800'01ad  0x14  Code  Gb  exit.o [4]
+__iar_data_init3         0x800'0115  0x28  Code  Gb  data_init.o [3]
+__iar_lz77_init_single3
+                         0x800'0041  0x80  Code  Gb  lz77_init_single.o [3]
+__iar_program_start      0x800'01c1        Code  Gb  cstartup_M.o [3]
+__iar_table_init3        0x800'013d  0x18  Code  Gb  data_init.o [3]
+__low_level_init         0x800'0193   0x4  Code  Gb  low_level_init.o [2]
+__vector_table           0x800'0000        Data  Gb  vector_table_M.o [3]
+_call_main               0x800'0181        Code  Gb  cmain.o [3]
+_exit                    0x800'01a1        Code  Gb  cexit.o [3]
+app_main                0x2000'00a5  0x44  Code  Gb  main.o [1]
+exit                     0x800'0197   0x8  Code  Gb  exit.o [2]
+main                     0x800'00c1  0x54  Code  Gb  boot_main.o [1]
+systick_count           0x2000'0118   0x4  Data  Gb  main.o [1]
+
+
+[1] = C:\home\B2\PROJ31_merged\Debug\Obj
+[2] = dl6M_tln.a
+[3] = rt6M_tl.a
+[4] = shb_l.a
+
+    468 bytes of readonly  code memory
+    276 bytes of readwrite code memory
+    208 bytes of readonly  data memory
+  1'032 bytes of readwrite data memory (+ 36 absolute)
+
+Errors: none
+Warnings: none
